@@ -18,9 +18,11 @@ The implementation follows the code used for the paper:
 model/rcp_egs.py                 model and checkpoint utilities
 scripts/infer_demo.py            run one far/mic pair
 scripts/make_demo_from_pickle.py generate demo clips from FINAL-DATA pickle
-demo/                            demo audio and case metadata
+demo/                            three 12-s demo cases and metadata
 checkpoints/                     local checkpoint instructions
 ```
+
+Three 12-s demo cases are included under `demo/`: fixed, abrupt, and gradual paths.
 
 ## Installation
 

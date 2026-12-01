@@ -24,7 +24,16 @@ QREF = 1e-4
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 DTYPE = torch.float32
 CDTYPE = torch.complex64
-HANN = torch.hann_window(NFFT, periodic=True, dtype=DTYPE, device=DEVICE)
+_HANN_CACHE = {}
+
+
+def _hann(device: torch.device) -> torch.Tensor:
+    key = str(device)
+    if key not in _HANN_CACHE:
+        _HANN_CACHE[key] = torch.hann_window(
+            NFFT, periodic=True, dtype=DTYPE, device=device
+        )
+    return _HANN_CACHE[key]
 
 
 def stft(x: torch.Tensor) -> torch.Tensor:
@@ -33,7 +42,7 @@ def stft(x: torch.Tensor) -> torch.Tensor:
         n_fft=NFFT,
         hop_length=HOP,
         win_length=NFFT,
-        window=HANN,
+        window=_hann(x.device),
         center=True,
         return_complex=True,
     )
@@ -45,7 +54,7 @@ def istft(x: torch.Tensor, length: int) -> torch.Tensor:
         n_fft=NFFT,
         hop_length=HOP,
         win_length=NFFT,
-        window=HANN,
+        window=_hann(x.device),
         center=True,
         length=length,
     )
