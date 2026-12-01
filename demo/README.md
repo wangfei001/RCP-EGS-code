@@ -5,7 +5,7 @@ Three 12-s test cases are included, one per path mode:
 | Case | Path | SNR | SER |
 |---|---|---:|---:|
 | `00_fixed` | fixed | 5 dB | 0 dB |
-| `01_abrupt` | abrupt | 0 dB | -5 dB |
+| `01_abrupt` | abrupt | 5 dB | 0 dB |
 | `02_gradual` | gradual | 10 dB | 5 dB |
 
 Each case contains:

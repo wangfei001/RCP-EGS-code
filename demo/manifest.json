@@ -15,10 +15,10 @@
   },
   {
     "name": "01_abrupt",
-    "id": "test_20261228128",
+    "id": "test_20261228636",
     "path_mode": "abrupt",
-    "snr": 0.0,
-    "ser": -5.0,
+    "snr": 5.0,
+    "ser": 0.0,
     "rir_type": "sim",
     "far": "01_abrupt_far.wav",
     "mic": "01_abrupt_mic.wav",
