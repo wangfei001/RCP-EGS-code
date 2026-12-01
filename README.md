@@ -62,7 +62,12 @@ The training script expects the FINAL-DATA pickle format and an RCJ checkpoint
 containing weights and feature-normalization statistics:
 
 ```bash
-python scripts/train_joint.py   --data /path/to/final_data_air_en.pkl   --base-checkpoint checkpoints/ckpt_rcj.json   --out checkpoints/rcp_egs.pt   --epochs 6 --batch 8
+python scripts/train_joint.py \
+  --data /path/to/final_data_air_en.pkl \
+  --base-checkpoint checkpoints/ckpt_rcj.json \
+  --out checkpoints/rcp_egs.pt \
+  --epochs 6 \
+  --batch 8
 ```
 
 It uses the normalized echo/near-end objective and the same validation

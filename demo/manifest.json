@@ -11,9 +11,7 @@
     "near": "00_fixed_near.wav",
     "enhanced": "00_fixed_enhanced.wav",
     "alpha": 1.3157613277435303,
-    "floor": 0.050958286970853806,
-    "rcp_egs_erle_db": 17.6224,
-    "rcp_egs_pesq_wb": 1.1225
+    "floor": 0.050958286970853806
   },
   {
     "name": "01_abrupt",
@@ -27,9 +25,7 @@
     "near": "01_abrupt_near.wav",
     "enhanced": "01_abrupt_enhanced.wav",
     "alpha": 1.3157613277435303,
-    "floor": 0.050958286970853806,
-    "rcp_egs_erle_db": 11.7023,
-    "rcp_egs_pesq_wb": 1.2352
+    "floor": 0.050958286970853806
   },
   {
     "name": "02_gradual",
@@ -43,8 +39,6 @@
     "near": "02_gradual_near.wav",
     "enhanced": "02_gradual_enhanced.wav",
     "alpha": 1.3157613277435303,
-    "floor": 0.050958286970853806,
-    "rcp_egs_erle_db": 20.0443,
-    "rcp_egs_pesq_wb": 2.1838
+    "floor": 0.050958286970853806
   }
 ]
