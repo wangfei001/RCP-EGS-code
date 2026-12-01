@@ -1,0 +1,44 @@
+[
+  {
+    "name": "00_fixed",
+    "id": "test_20261228604",
+    "path_mode": "fixed",
+    "snr": 5.0,
+    "ser": 0.0,
+    "rir_type": "sim",
+    "far": "00_fixed_far.wav",
+    "mic": "00_fixed_mic.wav",
+    "near": "00_fixed_near.wav",
+    "enhanced": "00_fixed_enhanced.wav",
+    "alpha": 1.3157613277435303,
+    "floor": 0.050958286970853806
+  },
+  {
+    "name": "01_abrupt",
+    "id": "test_20261228128",
+    "path_mode": "abrupt",
+    "snr": 0.0,
+    "ser": -5.0,
+    "rir_type": "sim",
+    "far": "01_abrupt_far.wav",
+    "mic": "01_abrupt_mic.wav",
+    "near": "01_abrupt_near.wav",
+    "enhanced": "01_abrupt_enhanced.wav",
+    "alpha": 1.3157613277435303,
+    "floor": 0.050958286970853806
+  },
+  {
+    "name": "02_gradual",
+    "id": "test_20261229164",
+    "path_mode": "gradual",
+    "snr": 10.0,
+    "ser": 5.0,
+    "rir_type": "sim",
+    "far": "02_gradual_far.wav",
+    "mic": "02_gradual_mic.wav",
+    "near": "02_gradual_near.wav",
+    "enhanced": "02_gradual_enhanced.wav",
+    "alpha": 1.3157613277435303,
+    "floor": 0.050958286970853806
+  }
+]

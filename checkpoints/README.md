@@ -1,14 +1,15 @@
 # Checkpoints
 
-The repository can use the two original training outputs:
+This directory includes:
 
-- `ckpt_joint_rcj_dfsm.json` — joint checkpoint containing `state.w`,
-  `best.alpha`, and `best.floor`.
-- `ckpt_rcj.json` — RCJ checkpoint containing controller weights and the
-  feature-normalization statistics `mu` and `sd`.
+- `rcp_egs.pt` — portable inference checkpoint containing `w`, `mu`, `sd`,
+  `alpha`, and `floor`.
+- `ckpt_joint_rcj_dfsm.json` — original joint training checkpoint.
+- `ckpt_rcj.json` — original RCJ checkpoint with feature-normalization
+  statistics.
 
-The original files use `.json` suffixes but are serialized with `torch.save`.
-For a one-file inference checkpoint, run:
+The original files use a `.json` suffix but are serialized with `torch.save`.
+For a fresh export, run:
 
 ```bash
 python scripts/export_checkpoint.py \

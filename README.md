@@ -32,7 +32,8 @@ pip install -r requirements.txt
 
 ## Checkpoints
 
-The original training outputs can be used directly, or merged into one portable checkpoint:
+A portable inference checkpoint is already included at `checkpoints/rcp_egs.pt`.
+The original training outputs are also included. They can be merged again with:
 
 ```bash
 python scripts/export_checkpoint.py \
